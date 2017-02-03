@@ -1,13 +1,18 @@
-# Sezon 01: Synteza i analiza dźwięku w pure data
+# Sezon 01: Synteza i analiza dźwięku w pure data :: DŹWIĘK I INTERAKCJA
 
-## Poruszone zagadnienia / aktywności
-- 
+## Poruszone Zagadnienia:
+- Dźwęk jako zjawisko fizyczne
+- Dźwięk w postaci cyfrowej
+- Podstawowe zagadnienia muzyki elektronicznej (pętla, sekwencer)
+- Podstawy Pure Data
+- Protokół MIDI
+- Środowisko Pure Data Extended
+
+## Wprowadzone polecenia 
+- (obiekty Pd): object, message, number, bang, toggle, slider, array, adc~, dac~, osc~, *~, +~, phasor~
 
 ### Demonstracja FEEDBOXES 
 autonomous sound toys: http://www.krzysztofcybulski.com/
-
-### Wprowadzone nowe polecenia, typy, biblioteki i inne elementy
-- Środowisko Pure Data Extended
 
 ## Praca domowa
 Brak
